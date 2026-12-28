@@ -721,9 +721,8 @@
             <option>Hotel Fontan Reforma</option>
             <option>Faunna Rooftop</option>
             <option>Restaurante Daikoku</option>
-            <!-- NUEVOS HOTELES -->
-            <option>Courtyard by Marriott Monterrey San Jeronimo</option>
-            <option>voco Saltillo Suites by IHG</option>
+            <option>Marriott Monterrey</option>
+            <option>Saltillo Suites</option>
           </select>
         </div>
 
@@ -1524,14 +1523,13 @@
           return;
         }
 
-        // ===== DETECCIÓN DE FONDO (CON MONTERREY Y SALTILLO) =====
         let fondoClave;
         if (hotelSeleccionado.toLowerCase().includes("sheraton")) fondoClave = "sheraton";
         else if (hotelSeleccionado.toLowerCase().includes("daikoku")) fondoClave = "daikoku";
         else if (hotelSeleccionado.toLowerCase().includes("faunna")) fondoClave = "faunna";
         else if (hotelSeleccionado.toLowerCase().includes("fontan")) fondoClave = "fontan";
-        else if (hotelSeleccionado.toLowerCase().includes("monterrey")) fondoClave = "monterrey"; // NUEVO
-        else if (hotelSeleccionado.toLowerCase().includes("saltillo")) fondoClave = "saltillo";   // NUEVO
+        else if (hotelSeleccionado.toLowerCase().includes("monterrey")) fondoClave = "monterrey"; 
+        else if (hotelSeleccionado.toLowerCase().includes("saltillo")) fondoClave = "saltillo";   
         else fondoClave = hotelSeleccionado.toLowerCase();
 
         if (!fondos[fondoClave]) {
