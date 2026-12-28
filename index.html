@@ -1764,11 +1764,13 @@
           return;
         }
 
-        // ===== NUEVO: RECUADRO AZUL MARINO SEMITRANSPARENTE PARA CONTRASTE =====
-        docPdf.setFillColor(10, 25, 55); // Azul marino oscuro
-        docPdf.setGState(new docPdf.GState({ opacity: 0.72 }));
-        docPdf.rect(14, 70, 182, 210, "F");
+        docPdf.setFillColor(10, 25, 55); 
+        docPdf.setGState(new docPdf.GState({ opacity: 0.78 }));
+        docPdf.roundedRect(14, 78, 182, 140, 4, 4, "F");
         docPdf.setGState(new docPdf.GState({ opacity: 1 }));
+        docPdf.setDrawColor(212, 175, 55);
+        docPdf.setLineWidth(0.6);
+        docPdf.roundedRect(14, 78, 182, 140, 4, 4, "S");
 
         docPdf.setTextColor(255, 255, 255);
 
