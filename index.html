@@ -725,7 +725,6 @@
             <option>Saltillo Suites</option>
           </select>
 
-          <!-- NUEVO: botón para gestionar hoteles -->
           <button type="button" id="gestionarHotelesBtn" style="width:100%; margin-top:10px; background:linear-gradient(135deg,#F59E0B,#B45309); border:none;">
             <i class="fas fa-hotel"></i> Agregar / Quitar Hotel
           </button>
@@ -836,9 +835,7 @@
   </div>
 
   <script type="module">
-    // =================================================================
-    // ==  CONFIGURACIÓN DE FIREBASE                                 ==
-    // =================================================================
+   
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
     import {
       getFirestore, collection, addDoc, onSnapshot,
