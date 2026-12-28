@@ -893,10 +893,7 @@
       let contadorCitas = 1;
       let premanifiestoVisible = false;
       let registroEnEdicion = null;
-
-      // =================================================================
-      // ===== GESTIÓN DE SUPERVISORAS =========
-      // =================================================================
+      
       function obtenerSupervisoras() {
         try {
           const guardadas = localStorage.getItem(LS_SUPERVISORAS_KEY);
@@ -1822,7 +1819,6 @@
 
         let y = inicioY + 24;
 
-        // Ubicación según hotel (dinámica desde gestor o default)
         let ubicacionHotel = hotelObj?.ubicacion || "#";
         if (fondoClave === "faunna") ubicacionHotel = "https://maps.app.goo.gl/kXEXCGmFtxHJxe2F8";
         else if (fondoClave === "fontan") ubicacionHotel = "https://maps.app.goo.gl/UVjAHobxNAHP5bwu9";
